@@ -51,7 +51,6 @@ computer science fundamentals, and AI application engineering.
 | --- | --- | --- |
 | [ScorePulse](https://github.com/Akai-Outlaw/ScorePulse) | Sports scoreboard Chrome extension — in development | JavaScript, HTML, CSS |
 | [Movie Database](https://github.com/Akai-Outlaw/Movie_DB) | Movie management command-line application | Python, JSON |
-| [SQL Motor](https://github.com/Akai-Outlaw/SQL-motor) | Relational database project | MySQL, SQL |
 | [Retail Report](https://github.com/Akai-Outlaw/Retail-Report) | Interactive sales and profitability analysis | Excel, Power Query |
 | [Lead-Tracker](https://github.com/Akai-Outlaw/Lead-Tracker) | Guided Chrome extension project for saving leads | JavaScript, Manifest V3 |
 
